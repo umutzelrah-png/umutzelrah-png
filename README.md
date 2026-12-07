@@ -1,4 +1,4 @@
-# Umut Şensöz
+![Umut Şensöz](banner.webp)
 
 **Independent Software Developer**
 
