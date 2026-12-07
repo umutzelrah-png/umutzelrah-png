@@ -1,11 +1,10 @@
-![Umut Şensöz](banner.webp)
+![Umut Şensöz — Independent Software Developer](banner.webp)
 
 **Independent Software Developer**
 
 I design, build and deploy software for real-world business needs, with a focus on maintainability, security and reliable infrastructure.
 
 [Website](https://zelrah.dev)
-
 
 ## Technology stack
 
