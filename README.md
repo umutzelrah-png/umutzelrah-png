@@ -31,9 +31,13 @@ Technologies used across projects and areas of ongoing exploration, including Ru
 - **Performance & reliability** — prioritize dependable, efficient operation.
 - **Production readiness** — document, test and deploy with care.
 
-## Selected project
+## Selected projects
 
-- [ZelrahAC](https://github.com/umutzelrah-png/ZelrahAC) — Java project.
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| [CNCGuard](https://github.com/usensoz/CNCGuard) | Offline G-code static analysis, 3D toolpath visualization and reporting. [v0.1.0-alpha](https://github.com/usensoz/CNCGuard/releases/tag/v0.1.0-alpha) | Rust · Tauri · Three.js |
+| [DeployDoctor](https://github.com/usensoz/deploydoctor) | Cross-platform CLI for diagnosing deployment, networking, database and infrastructure issues. | Go |
+| [ZelrahAC](https://github.com/usensoz/ZelrahAC) | Packet-first anti-cheat for Minecraft Paper servers, focused on evidence-driven detection. | Java · Paper · PacketEvents |
 
 ---
 
