@@ -9,9 +9,9 @@ I design, build and deploy software for real-world business needs, with a focus 
 
 ## Technology stack
 
-![TypeScript, Next.js, Node.js, PostgreSQL and Docker](technology-stack.svg)
+![Technology stack: TypeScript, Next.js, Node.js, PostgreSQL, Docker, JavaScript, React, Java, Redis, Linux, Git, Prisma, SQLite, NestJS, Tailwind CSS](technology-stack.svg)
 
-Also working with JavaScript, Java, Redis, Linux and Git.
+Currently exploring Rust and Tauri through CNCGuard.
 
 ---
 
