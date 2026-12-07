@@ -9,7 +9,9 @@ I design, build and deploy software for real-world business needs, with a focus 
 
 ## Technology stack
 
-![Technology stack: TypeScript, JavaScript, Next.js, Node.js, Java, PostgreSQL, Redis, Docker, Linux and Git](technology-stack.svg)
+![TypeScript, Next.js, Node.js, PostgreSQL and Docker](technology-stack.svg)
+
+Also working with JavaScript, Java, Redis, Linux and Git.
 
 ---
 
