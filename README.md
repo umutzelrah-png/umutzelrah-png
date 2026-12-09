@@ -4,7 +4,7 @@
 
 I design, build and deploy software for real-world business needs, with a focus on maintainability, security and reliable infrastructure.
 
-[Website](https://zelrah.dev)
+[Website](https://zelrah.dev) · [Buy Me a Coffee](https://buymeacoffee.com/usensoz)
 
 ## Technology stack
 
